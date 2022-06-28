@@ -11,6 +11,8 @@ The network configuration for the pfsense machine is relatively easy, and is a g
 
 ![image](https://user-images.githubusercontent.com/45649109/176061301-f1c19afa-1018-4a7f-aa17-118d33e99124.png)
 
+***
+
 
 ### Step Two: Assign Interfaces
 
@@ -26,8 +28,18 @@ The network configuration for the pfsense machine is relatively easy, and is a g
  
 - After this the system will take a couple minutes to assign the interfaces and on the default interface, you will see the interfaces that are set. 
 
+*** 
+
 
 ### Step Three: Set Interfaces IP Addresses
 
-- When on the default interface, you will select option number 2, in order to set the IP addresses. In this case, we are just going with the bare minimal. For the WAN interface, we will be setting up DHCP for IPv4 in order to create a DHCP pool for the other machines. 
+- When on the default interface, you will select option number 2, in order to set the IP addresses. In this case, we are just going with the bare minimal. For the WAN interface, we will be setting up DHCP for IPv4 in order to create a DHCP pool for the other machines. IPv6 and HTTP is not required for this network, as it is just a minimalist setup. 
+- When the configuration is set like the screenshot below (_figure 1.5_) hit enter and continue.
 
+![image](https://user-images.githubusercontent.com/45649109/176067083-2877bb4a-4dbe-48c6-a5fb-3bfd85607435.png)
+
+- When configuring the WAN, make sure the IP address that you input is on same outward facing network as the default machine.
+- Setting up the LAN is the same configuration, except we do not need to set up DHCP, so you can put a NO for this part. We will be assigning each machine's IP addresses manually. 
+- For this specific network, we are going to use 192.168.100.1/24 for the network and subnet.
+
+***
