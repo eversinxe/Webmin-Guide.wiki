@@ -43,3 +43,9 @@ The network configuration for the pfsense machine is relatively easy, and is a g
 - For this specific network, we are going to use 192.168.100.1/24 for the network and subnet.
 
 ***
+
+### Conclusion
+
+- The network configuration is setup for now for the network, and for the machines to be able to reach outside the network.
+
+***
