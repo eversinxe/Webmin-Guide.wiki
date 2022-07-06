@@ -3,5 +3,3 @@ For the firewall setup, we will be using a basic pfsense machine in order to mai
 - [[Network Configuration]]
 
 - [[pfsense GUI configuration]]
-
-- 
