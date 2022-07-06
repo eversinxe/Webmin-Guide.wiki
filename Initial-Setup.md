@@ -12,3 +12,26 @@ This initial setup will include the network configuration for the centos 7 machi
 
 ![image](https://user-images.githubusercontent.com/45649109/177469175-532c1298-1d3e-41fc-a3d1-eed07b5bfea5.png)
 
+- Save the Configuration
+- On the default `nmtui` screen, select the third option _Set system hostname_
+- Set the hostname as you please (keep it simple).
+
+- Reboot the system for the network configuration to take place.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+### Step Two: Adding New User
+- We will be adding a new user and adding it to the root group as this will give more security for the domain controller.
+- To create a new user type the following command 
+
+        # sudo adduser newuser
+
+- Setup the password for the new user with the following command 
+
+        # sudo passwd newuser
+
+- In order for the new user to be in the root group, you will need to use the following command 
+
+         # sudo usermod -aG wheel newuser
+
+- Reboot the system for the new user to take effect
+---------------------------------------------------------------------------------------------------------------------------------------------------
